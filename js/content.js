@@ -179,7 +179,7 @@ const SITE = {
   projects: [
     {
       title: "CariAcara",
-      meta: "Event discovery and ticketing platform. Founder and CEO. December 2025 – present.",
+      meta: "Event discovery and ticketing platform. Founder and Director. December 2025 – present.",
       url: "https://cariacara.id/",
       urlLabel: "Visit cariacara.id",
       problem:
@@ -366,7 +366,7 @@ const SITE = {
     },
     {
       company: "CariAcara",
-      role: "Founder and CEO",
+      role: "Founder and Director",
       when: "Dec 2025 – Present",
       loc: "Surabaya",
       bullets: [
