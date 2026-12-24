@@ -329,13 +329,41 @@ const SITE = {
       ],
     },
     {
-      title: "Rural Tourism API",
-      short: "Booking backend for rural tourism operators in Sabah.",
-      meta: "Booking backend for rural tourism operators in Sabah. ST Advisory, main backend contributor. December 2025 – August 2026.",
+      title: "RuTEC, rural tourism platform",
+      short: "Quotations, bookings and receipts for rural tourism operators in Sabah.",
+      meta: "Booking platform for rural tourism operators in Sabah. ST Advisory, main backend contributor. December 2025 – August 2026.",
+      url: "https://rutec.my/user-guide",
+      urlLabel: "Open the user guide",
       problem:
-        "Rural tourism operators and associations need to manage activities, accommodation and bookings in one system.",
-      did: "Built role and permission management, hardened login checks, made PDF generation reliable in Docker, and added a health endpoint, a CI migration check and a separate staging deployment.",
+        "Rural tourism operators and associations need to manage quotations, bookings and receipts for activities and accommodation in one system.",
+      did: "Worked on the backend: built role and permission management, hardened login checks, made PDF generation reliable in Docker, and added a health endpoint, a CI migration check and a separate staging deployment.",
       stack: "Node.js, Express, Sequelize, MySQL, Docker, GitHub Actions",
+      shots: [
+        {
+          img: "rutec_dashboard",
+          caption: "Operator dashboard: revenue, receipts and tourists for the day. Demo data.",
+        },
+        {
+          img: "rutec_quotation_detail",
+          caption: "Quotation that turns into a booking or a receipt. Demo data.",
+        },
+        {
+          img: "rutec_booking_list",
+          caption: "Bookings by type and payment status. Demo data.",
+        },
+        {
+          img: "rutec_booking_calendar",
+          caption: "Booking calendar: deposit and paid dates. Demo data.",
+        },
+        {
+          img: "rutec_receipt",
+          caption: "Payment receipt with a QR code for the customer. Demo data.",
+        },
+        {
+          img: "rutec_users",
+          caption: "User management: each staff account has a role. Demo data.",
+        },
+      ],
     },
     {
       title: "National digital identity integration",
@@ -665,6 +693,12 @@ const IMG = {
   aims_production: { w: 1366, h: 768, src: "images/aims-production.webp" },
   lkm_dashboard: { w: 1366, h: 860, src: "images/lkm-dashboard.webp" },
   lkm_centres: { w: 1366, h: 860, src: "images/lkm-centres.webp" },
+  rutec_dashboard: { w: 1280, h: 800, src: "images/rutec-dashboard.webp" },
+  rutec_quotation_detail: { w: 1280, h: 800, src: "images/rutec-quotation-detail.webp" },
+  rutec_booking_list: { w: 1280, h: 800, src: "images/rutec-booking-list.webp" },
+  rutec_booking_calendar: { w: 1280, h: 800, src: "images/rutec-booking-calendar.webp" },
+  rutec_receipt: { w: 1280, h: 800, src: "images/rutec-receipt.webp" },
+  rutec_users: { w: 1280, h: 800, src: "images/rutec-users.webp" },
   ca_home: { w: 1366, h: 768, src: "images/ca-home.webp" },
   ca_event: { w: 1366, h: 600, src: "images/ca-event.webp" },
   ca_ticket: { w: 560, h: 1212, src: "images/ca-ticket.webp" },
