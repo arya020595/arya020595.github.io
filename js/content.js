@@ -179,14 +179,14 @@ const SITE = {
   projects: [
     {
       title: "CariAcara",
-      meta: "Event discovery and ticketing platform. Founder and Director. December 2025 – present.",
+      meta: "Event discovery and ticketing platform. Founder and Director. Started July 2025, live since April 2026.",
       url: "https://cariacara.id/",
       urlLabel: "Visit cariacara.id",
       problem:
         "People in Indonesia need one place to find events, and small organizers need a simple way to sell tickets and manage attendees.",
       did: "Designed, built and launched the platform: event discovery with map and calendar views, online ticket sales, e-tickets, QR check-in and an organizer dashboard. Integrated the Faspay payment gateway and resolved a firewall conflict that was blocking its webhooks.",
       outcome:
-        "Live in production, with automated deployment, a staging environment, rollback and error monitoring.",
+        "Live since April 2026, with automated deployment, a staging environment, rollback and error monitoring.",
       stack: "Ruby on Rails 8, PostgreSQL, Hotwire, Solid Queue, Docker, Cloudflare, GitHub Actions, Sentry",
     },
     {
@@ -367,10 +367,10 @@ const SITE = {
     {
       company: "CariAcara",
       role: "Founder and Director",
-      when: "Dec 2025 – Present",
+      when: "Jul 2025 – Present",
       loc: "Surabaya",
       bullets: [
-        "Designed, built and launched an event discovery and ticketing platform with map and calendar views, online ticket sales, e-tickets, QR check-in and an organizer dashboard.",
+        "Planned, designed and built an event discovery and ticketing platform, live since April 2026, with map and calendar views, online ticket sales, e-tickets, QR check-in and an organizer dashboard.",
         "Integrated the Faspay payment gateway and resolved a firewall conflict that was blocking its webhooks.",
         "Run the full stack in production, including CI/CD with staging and rollback.",
       ],
@@ -421,7 +421,7 @@ const SITE = {
       value: "Remote from Surabaya (UTC+7), experienced leading a team across Malaysia, Brunei and Indonesia",
     },
     { label: "Engagement", value: "" }, // e.g. "Full-time or long-term contract"
-    { label: "Languages", value: "" }, // e.g. "Indonesian (native), English (professional)"
+    { label: "Languages", value: "Indonesian (native), English (conversational)" },
   ],
 
   // Education. The section stays hidden if this list is empty.
