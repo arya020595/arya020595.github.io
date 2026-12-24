@@ -168,7 +168,7 @@
   <div class="wrap sec-grid">
     <div class="sec-head">
       <h2 id="cases-title">Selected engineering impact</h2>
-      <p class="lede">Four stories: running production at scale, designing a national fisheries platform, rebuilding how a team ships, and growing the people who ship.</p>
+      <p class="lede">Five stories: running production at scale, designing a national fisheries platform, taking plantation work from field to payslip, rebuilding how a team ships, and growing the people who ship.</p>
     </div>
     <div>
       <article class="case" aria-labelledby="case-a">
@@ -260,6 +260,7 @@
         <details class="more"><summary><span class="o">Read the full case study</span><span class="c">Hide the full case study</span></summary><div class="more-body">
         <p>It has two surfaces. Department officers use a desktop console to manage companies, fishermen and master data, and to approve manifests. Fishing companies use a mobile app to file trip manifests at sea and give their own staff access. There is often no signal at sea, so before leaving port the app downloads everything the trip needs, and catch records sync back in bulk once the vessel is in range again. Together they cover registration, trips and catch reporting, multi-level approvals, certificates and management reporting, in English and Malay.</p>
         <ul class="shots tall" data-shots="caseD" aria-label="Screenshots: BruFINS mobile app"></ul>
+        <ul class="shots" data-shots="caseDadmin" aria-label="Screenshots: BruFINS officer console"></ul>
         <p>These are the decisions that shape it.</p>
         <div class="design-block">
           <h4>Every request passes six layers, each with one job</h4>
@@ -351,6 +352,31 @@
           </ul>
         </div>
         <p class="stackline">Ruby on Rails 8 (API-only), PostgreSQL, Pundit, AASM, dry-monads, Blueprinter, Ransack, Audited, Solid Queue, MinIO (S3-compatible storage), Docker, GitHub Actions, Sentry. Frontend: Vue 3 and Quasar PWA.</p>
+        </div></details>
+      </article>
+
+      <article class="case" aria-labelledby="case-e">
+        <div class="kicker">ST Advisory, 2025–2026</div>
+        <h3 id="case-e">From field work to payslip on a palm oil plantation</h3>
+        <p class="summary">Intent Harvest runs a plantation's daily operations: work orders, workers, inventory, production and payroll in one system. I was its main developer, from the data model to production deployment.</p>
+        <ul class="figs three"><li><div class="v">6,180</div><div class="k">work orders completed in production, as of December 2026</div></li><li><div class="v">4</div><div class="k">work order states, with every transition recorded</div></li><li><div class="v">2</div><div class="k">company deployments configured from one codebase</div></li></ul>
+        <figure class="case-fig wide">
+          <button type="button" class="shot" data-img="ih_dashboard" data-cap="Dashboard: work orders by status, with the most recent ones ready to open." aria-label="Enlarge screenshot: Intent Harvest dashboard"><img src="images/ih-dashboard.webp" alt="" width="1366" height="768" loading="lazy"></button>
+          <figcaption>Dashboard: work orders by status, with the most recent ones ready to open.</figcaption>
+        </figure>
+        <details class="more"><summary><span class="o">Read the full case study</span><span class="c">Hide the full case study</span></summary><div class="more-body">
+        <p>On a plantation, pay depends on what was done, in which block and at what rate. The system ties those together, so a worker's payslip traces back to approved work orders.</p>
+        <ul class="shots" data-shots="caseE" aria-label="Screenshots: Intent Harvest"></ul>
+        <div class="design-block">
+          <h4>The decisions that shape it</h4>
+          <ul>
+            <li>A work order moves through a state machine: ongoing, pending approval, amendment required, completed. It can't be submitted without workers or items attached.</li>
+            <li>Approving a work order updates the month's pay calculation. Deleting an approved one reverses its pay first, so payroll and field records stay in step.</li>
+            <li>Statutory deductions such as EPF are data with effective dates, not constants in code. Percentage, fixed and wage-range rules each have their own calculator.</li>
+            <li>Work orders keep a copy of the rate, block and vehicle details they were filed with, so past records stay readable when master data changes.</li>
+          </ul>
+        </div>
+        <p class="stackline">Ruby on Rails 8, PostgreSQL, Redis, Hotwire, Bootstrap, Pundit, AASM, dry-monads, Ransack, Docker, GitHub Actions, Sentry.</p>
         </div></details>
       </article>
 
@@ -596,7 +622,7 @@
   <div class="wrap">
     <div class="head-wide">
       <h2 id="projects-title">More projects</h2>
-      <p class="lede">Other work beyond the case studies. Client names are withheld where the work is confidential.</p>
+      <p class="lede">Other work beyond the case studies. Personal and commercially sensitive details in screenshots are redacted.</p>
     </div>
     <div id="project-list"></div>
   </div>

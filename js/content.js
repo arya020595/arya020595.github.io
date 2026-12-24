@@ -190,7 +190,7 @@ const SITE = {
       stack: "Ruby on Rails 8, PostgreSQL, Hotwire, Solid Queue, Docker, Cloudflare, GitHub Actions, Sentry",
     },
     {
-      title: "Client BI portal",
+      title: "ST Insight Hub, client BI portal",
       meta: "Advisory analytics. Owner, solo build. March 2026, three weeks.",
       problem:
         "Clients needed access to business intelligence dashboards without exposing internal infrastructure.",
@@ -198,6 +198,90 @@ const SITE = {
       outcome:
         "Delivered on its target date and in production, giving all of the firm's clients access through one secure portal.",
       stack: "Ruby on Rails, PostgreSQL, Docker, GitHub Actions",
+      shots: [
+        {
+          img: "hub_dashboards",
+          caption: "BI dashboards grouped by client project.",
+        },
+        {
+          img: "hub_projects",
+          caption: "Project management: each project belongs to a client company.",
+        },
+        {
+          img: "hub_home",
+          caption: "Overview with recent activity from the audit log.",
+        },
+      ],
+    },
+    {
+      title: "Semporna Jetty Resorts",
+      meta: "Resort registration and guest manifests, Semporna, Sabah. ST Advisory, team project. August 2026 – present.",
+      problem:
+        "Resorts around Semporna need one place to file guest and boat manifests and report their waste, and the authorities need to see it across every resort.",
+      did: "Built the waste management module, the admin portal with its internal roles, and the master data screens. Moved manifest PDF generation into background jobs and set up staging and production deployment.",
+      stack: "Ruby on Rails 7, PostgreSQL, Hotwire, Tailwind CSS, Docker, GitHub Actions",
+      shots: [
+        {
+          img: "sjr_waste",
+          caption: "Waste dashboard: monthly totals and composition by type, for all resorts or one.",
+        },
+        {
+          img: "sjr_manifest",
+          caption: "Manifest dashboard: forms filed, guests and status by month.",
+        },
+        {
+          img: "sjr_bi",
+          caption: "Embedded BI dashboard for activity, waste and manifest reporting.",
+        },
+      ],
+    },
+    {
+      title: "AIMS",
+      meta: "Agriculture Information Management System, Department of Agriculture and Agrifood, Brunei. ST Advisory, contributor. April 2026 – present.",
+      problem:
+        "The department manages crops, livestock, agrifood and biosecurity data in one large system that many developers work on.",
+      did: "Contributed BruneiID registration and resubmission flows, fixes from a security scan, biosecurity export improvements, and the staging deployment pipeline.",
+      stack: "Next.js, GraphQL, Prisma, MySQL, Redis, Docker, GitHub Actions",
+      shots: [
+        {
+          img: "aims_overall",
+          caption: "Overall production dashboard: entry point to farmer, company and labour reports.",
+        },
+        {
+          img: "aims_ruminant",
+          caption: "Ruminant dashboard: production, stock and retail value reports.",
+        },
+        {
+          img: "aims_production",
+          caption: "Livestock production records with month filter and Excel export. Test record.",
+        },
+      ],
+    },
+    {
+      title: "LKM-SEP",
+      meta: "Economic data system for the Malaysian Cocoa Board. ST Advisory, team project. March – August 2026.",
+      problem:
+        "The board tracks cocoa prices, trade data, and estate and smallholder censuses, and its daily price records have to reach another database on schedule.",
+      did: "Worked on the scheduled price sync to SQL Server, including the fix that stops duplicate rows, plus database seeding, a health check, and staging deployment with CI/CD.",
+      stack: "Next.js, GraphQL, MongoDB, Redis, SQL Server, PM2, GitHub Actions",
+      shots: [
+        {
+          img: "lkm_dashboard",
+          caption: "Dashboard index: domestic prices, futures, ICCO prices and trade data.",
+        },
+        {
+          img: "lkm_centres",
+          caption: "Master data: cooperative centres. Local seed data.",
+        },
+      ],
+    },
+    {
+      title: "Rural Tourism API",
+      meta: "Booking backend for rural tourism operators in Sabah. ST Advisory, main backend contributor. December 2025 – August 2026.",
+      problem:
+        "Rural tourism operators and associations need to manage activities, accommodation and bookings in one system.",
+      did: "Built role and permission management, hardened login checks, made PDF generation reliable in Docker, and added a health endpoint, a CI migration check and a separate staging deployment.",
+      stack: "Node.js, Express, Sequelize, MySQL, Docker, GitHub Actions",
     },
     {
       title: "National digital identity integration",
@@ -250,7 +334,56 @@ const SITE = {
   ],
 
   caseShots: {
+    caseE: [
+      {
+        img: "ih_approvals",
+        caption:
+          "Approval queue: completed field work waits here before it counts toward pay.",
+      },
+      {
+        img: "ih_pay",
+        caption:
+          "Monthly pay calculations, built from approved work orders. Amounts redacted.",
+      },
+      {
+        img: "ih_production",
+        caption:
+          "Daily production by block and mill, with CSV and PDF export. Mill and tonnage details redacted.",
+      },
+      {
+        img: "ih_inventory",
+        caption:
+          "Inventory: tools and spare parts by category and unit.",
+      },
+      {
+        img: "ih_roles",
+        caption:
+          "Roles from field clerk to top management, each with its own permissions.",
+      },
+    ],
+    caseDadmin: [
+      {
+        img: "fins_admin_approval",
+        caption:
+          "Officer console: company registrations waiting for approval. Company details redacted.",
+      },
+      {
+        img: "fins_admin_species",
+        caption:
+          "Officer console: the species dictionary behind every catch report.",
+      },
+    ],
     caseD: [
+      {
+        img: "fins_mobile_portout",
+        caption:
+          "Company app: requesting port-out, with vessel, crew and expense sections. Seed data.",
+      },
+      {
+        img: "fins_mobile_roles",
+        caption:
+          "Company app: owners manage their own staff's roles and access. Seed data.",
+      },
       {
         img: "fins_mobile_manifest",
         caption:
@@ -449,6 +582,27 @@ const IMG = {
   fins_admin_manifests: { w: 1366, h: 599, src: "images/fins-admin-manifests.webp" },
   fins_mobile_manifest: { w: 283, h: 605, src: "images/fins-mobile-manifest.webp" },
   fins_mobile_dashboard: { w: 283, h: 660, src: "images/fins-mobile-dashboard.webp" },
+  ih_dashboard: { w: 1366, h: 768, src: "images/ih-dashboard.webp" },
+  ih_approvals: { w: 1366, h: 768, src: "images/ih-approvals.webp" },
+  ih_pay: { w: 1366, h: 768, src: "images/ih-pay.webp" },
+  ih_production: { w: 1366, h: 768, src: "images/ih-production.webp" },
+  ih_inventory: { w: 1366, h: 768, src: "images/ih-inventory.webp" },
+  ih_roles: { w: 1366, h: 768, src: "images/ih-roles.webp" },
+  fins_admin_approval: { w: 1366, h: 768, src: "images/fins-admin-approval.webp" },
+  fins_admin_species: { w: 1366, h: 768, src: "images/fins-admin-species.webp" },
+  fins_mobile_portout: { w: 560, h: 1212, src: "images/fins-mobile-portout.webp" },
+  fins_mobile_roles: { w: 560, h: 1212, src: "images/fins-mobile-roles.webp" },
+  hub_dashboards: { w: 1366, h: 768, src: "images/hub-dashboards.webp" },
+  hub_projects: { w: 1366, h: 768, src: "images/hub-projects.webp" },
+  hub_home: { w: 1366, h: 768, src: "images/hub-home.webp" },
+  sjr_waste: { w: 1366, h: 768, src: "images/sjr-waste.webp" },
+  sjr_manifest: { w: 1366, h: 768, src: "images/sjr-manifest.webp" },
+  sjr_bi: { w: 1366, h: 768, src: "images/sjr-bi.webp" },
+  aims_overall: { w: 1366, h: 768, src: "images/aims-overall.webp" },
+  aims_ruminant: { w: 1366, h: 768, src: "images/aims-ruminant.webp" },
+  aims_production: { w: 1366, h: 768, src: "images/aims-production.webp" },
+  lkm_dashboard: { w: 1366, h: 860, src: "images/lkm-dashboard.webp" },
+  lkm_centres: { w: 1366, h: 860, src: "images/lkm-centres.webp" },
   unair_events: { w: 572, h: 394, src: "images/unair-events.webp" },
   unair_search: { w: 487, h: 360, src: "images/unair-search.webp" },
 };
