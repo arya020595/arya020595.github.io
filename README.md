@@ -5,7 +5,7 @@ Personal portfolio: plain HTML, CSS and JavaScript, no build step. GitHub Pages 
 | Path | What it holds |
 |---|---|
 | `index.html` | Page structure, hero, case studies and leadership copy |
-| `js/content.js` | Editable content: links, metrics, projects, experience, toolbox, screenshots |
+| `js/content.js` | Editable content: links, metrics, featured work, projects, experience, toolbox, screenshots |
 | `js/main.js` | Rendering and interaction |
 | `css/style.css` | All styles |
 | `images/`, `fonts/` | Screenshots (WebP) and the self-hosted Nunito font |

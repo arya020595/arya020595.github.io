@@ -61,10 +61,10 @@
     <nav aria-label="Primary">
       <ul class="nav-links" id="nav-links">
         <li><a href="#impact">Impact</a></li>
+        <li><a href="#work">Work</a></li>
         <li><a href="#experience">Experience</a></li>
         <li><a href="#cases">Case Studies</a></li>
-        <li><a href="#engineering">Engineering</a></li>
-        <li><a href="#leadership">Leadership</a></li>
+        <li><a href="#how">How I Lead</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#writing">Writing</a></li>
         <li><a href="#contact">Contact</a></li>
@@ -91,50 +91,29 @@
         <img src="images/portrait.webp" alt="Portrait of Arya Rifqi Pratama" width="92" height="114">
         <div>
           <div class="name">Arya Rifqi Pratama</div>
-          <div class="role">Technical Lead · Full Stack Engineer</div>
+          <div class="role">Technical Lead · Full Stack Engineer · Ruby on Rails</div>
         </div>
       </div>
-      <h1 id="hero-title"><span>Building reliable software,</span> <span>stronger engineering systems,</span> <span>and teams that can own them.</span></h1>
-      <p class="intro">I build reliable production systems, improve the engineering process around them, and help other engineers become stronger.</p>
+      <h1 id="hero-title">Technical Lead who ships Ruby on Rails systems for government and business.</h1>
+      <p class="intro">8 years building production software, from a national fisheries platform to an e-pharmacy handling 700+ orders a day. I design it, build it, and lead the team that delivers it.</p>
       <div class="cta-row">
-        <a class="btn btn-primary" href="#cases">Explore my work</a>
+        <a class="btn btn-primary" href="#work">See my work</a>
         <a class="btn btn-ghost" data-link="resume">View resume</a>
       </div>
       <dl class="quick">
-        <div><dt>Now</dt><dd>Acting Technical Lead, ST Advisory</dd></div>
-        <div><dt>Experience</dt><dd>8 years in software engineering</dd></div>
-        <div><dt>Location</dt><dd>Surabaya (UTC+7), open to remote</dd></div>
+        <div><dt>Open to</dt><dd>Senior Rails Engineer, Technical Lead</dd></div>
+        <div><dt>Core stack</dt><dd>Ruby on Rails, PostgreSQL, Hotwire, Docker</dd></div>
+        <div><dt>Location</dt><dd>Surabaya (UTC+7), remote, 4+ hours overlap with Europe</dd></div>
       </dl>
       <div class="meta-row"><span class="links"><a data-link="linkedin">LinkedIn</a><a data-link="github">GitHub</a><a data-link="email">Email</a></span></div>
     </div>
 
     <div>
-      <div class="log" aria-labelledby="log-title">
-        <div class="log-head"><strong id="log-title">A real production release</strong><span class="status" id="log-status">Passed</span></div>
-        <div class="log-job">
-          <h3><span>ci</span><span>2m 22s</span></h3>
-          <ol>
-            <li><span class="tick"><svg viewBox="0 0 10 10" fill="none" stroke-width="1.8"><path d="M2 5.2l2 2 4-4.4"/></svg></span><span>Initialize containers</span><span class="t">20s</span></li>
-            <li><span class="tick"><svg viewBox="0 0 10 10" fill="none" stroke-width="1.8"><path d="M2 5.2l2 2 4-4.4"/></svg></span><span>Set up Ruby</span><span class="t">1m 28s</span></li>
-            <li><span class="tick"><svg viewBox="0 0 10 10" fill="none" stroke-width="1.8"><path d="M2 5.2l2 2 4-4.4"/></svg></span><span>Prepare test database</span><span class="t">4s</span></li>
-            <li><span class="tick"><svg viewBox="0 0 10 10" fill="none" stroke-width="1.8"><path d="M2 5.2l2 2 4-4.4"/></svg></span><span>RuboCop</span><span class="t">5s</span></li>
-            <li><span class="tick"><svg viewBox="0 0 10 10" fill="none" stroke-width="1.8"><path d="M2 5.2l2 2 4-4.4"/></svg></span><span>Brakeman</span><span class="t">4s</span></li>
-            <li><span class="tick"><svg viewBox="0 0 10 10" fill="none" stroke-width="1.8"><path d="M2 5.2l2 2 4-4.4"/></svg></span><span>Bundler Audit</span><span class="t">2s</span></li>
-            <li><span class="tick"><svg viewBox="0 0 10 10" fill="none" stroke-width="1.8"><path d="M2 5.2l2 2 4-4.4"/></svg></span><span>Tests</span><span class="t">9s</span></li>
-          </ol>
-        </div>
-        <div class="log-job">
-          <h3><span>deploy</span><span>51s</span></h3>
-          <ol>
-            <li><span class="tick"><svg viewBox="0 0 10 10" fill="none" stroke-width="1.8"><path d="M2 5.2l2 2 4-4.4"/></svg></span><span>Notify Slack: starting</span><span class="t">0s</span></li>
-            <li><span class="tick"><svg viewBox="0 0 10 10" fill="none" stroke-width="1.8"><path d="M2 5.2l2 2 4-4.4"/></svg></span><span>Deploy to production</span><span class="t">38s</span></li>
-                        <li><span class="tick"><svg viewBox="0 0 10 10" fill="none" stroke-width="1.8"><path d="M2 5.2l2 2 4-4.4"/></svg></span><span>Create Sentry release</span><span class="t">2s</span></li>
-            <li><span class="tick"><svg viewBox="0 0 10 10" fill="none" stroke-width="1.8"><path d="M2 5.2l2 2 4-4.4"/></svg></span><span>Notify Slack: result</span><span class="t">0s</span></li>
-          </ol>
-        </div>
-        <div class="log-foot"><b>About 3 minutes from merge to production.</b> The same release used to take around 30 minutes by hand. If the health check fails, the previous version is restored automatically.</div>
+      <div class="hero-shots" aria-label="Systems I have built">
+        <a class="hero-shot big" href="#case-d"><img src="images/fins-admin-manifests.webp" alt="" width="1366" height="599"><span><b>BruFINS</b> National fisheries system, Brunei</span></a>
+        <a class="hero-shot " href="#case-e"><img src="images/ih-dashboard.webp" alt="" width="1366" height="768"><span><b>Intent Harvest</b> Plantation operations and payroll</span></a>
+        <a class="hero-shot " href="#proj-cariacara"><img src="images/ca-home.webp" alt="" width="1366" height="768"><span><b>CariAcara</b> My own ticketing platform</span></a>
       </div>
-      <p class="log-cap">Step timings from a real pipeline run I built, with project details removed.</p>
     </div>
   </div>
 </section>
@@ -147,6 +126,16 @@
       <p class="lede">Selected results from production engineering at Alodokter and technical leadership at ST Advisory.</p>
     </div>
     <ul class="metrics" id="metrics"></ul>
+  </div>
+</section>
+
+<!-- FEATURED WORK -->
+<section class="sec" id="work" aria-labelledby="work-title">
+  <div class="wrap">
+    <div class="head-wide">
+      <h2 id="work-title">Featured work</h2>
+    </div>
+    <ul class="feats" id="feats"></ul>
   </div>
 </section>
 
@@ -253,11 +242,11 @@
         <h3 id="case-d">Designing a national fisheries platform</h3>
         <p class="summary">BruFINS, the Fisheries Integrated National System of the Department of Fisheries, Brunei Darussalam, reached production within its September 2026 target. It was built from scratch: I wrote the backend Technical Analysis before any code, led the technical planning, and own the backend design that three developers build on.</p>
         <ul class="figs three"><li><div class="v">On target</div><div class="k">production go-live, September 2026</div></li><li><div class="v">3</div><div class="k">developers building on my backend design</div></li><li><div class="v">4 → 1</div><div class="k">record types sharing one approval engine</div></li></ul>
+        <details class="more"><summary><span class="o">Read the full case study</span><span class="c">Hide the full case study</span></summary><div class="more-body">
         <figure class="case-fig wide">
           <button type="button" class="shot" data-img="fins_admin_manifests" data-cap="Officer console: each manifest's port-out, port-in and catch verification status at a glance. Staging seed data." aria-label="Enlarge screenshot: BruFINS officer console, manifest list"><img src="images/fins-admin-manifests.webp" alt="" width="1366" height="599" loading="lazy"></button>
           <figcaption>Officer console: every manifest's port-out, port-in and catch verification status at a glance. Staging seed data.</figcaption>
         </figure>
-        <details class="more"><summary><span class="o">Read the full case study</span><span class="c">Hide the full case study</span></summary><div class="more-body">
         <p>It has two surfaces. Department officers use a desktop console to manage companies, fishermen and master data, and to approve manifests. Fishing companies use a mobile app to file trip manifests at sea and give their own staff access. There is often no signal at sea, so before leaving port the app downloads everything the trip needs, and catch records sync back in bulk once the vessel is in range again. Together they cover registration, trips and catch reporting, multi-level approvals, certificates and management reporting, in English and Malay.</p>
         <ul class="shots tall" data-shots="caseD" aria-label="Screenshots: BruFINS mobile app"></ul>
         <ul class="shots" data-shots="caseDadmin" aria-label="Screenshots: BruFINS officer console"></ul>
@@ -360,11 +349,11 @@
         <h3 id="case-e">From field work to payslip on a palm oil plantation</h3>
         <p class="summary">Intent Harvest runs a plantation's daily operations: work orders, workers, inventory, production and payroll in one system. I was its main developer, from the data model to production deployment.</p>
         <ul class="figs three"><li><div class="v">6,180</div><div class="k">work orders completed in production, as of December 2026</div></li><li><div class="v">4</div><div class="k">work order states, with every transition recorded</div></li><li><div class="v">2</div><div class="k">company deployments configured from one codebase</div></li></ul>
+        <details class="more"><summary><span class="o">Read the full case study</span><span class="c">Hide the full case study</span></summary><div class="more-body">
         <figure class="case-fig wide">
           <button type="button" class="shot" data-img="ih_dashboard" data-cap="Dashboard: work orders by status, with the most recent ones ready to open." aria-label="Enlarge screenshot: Intent Harvest dashboard"><img src="images/ih-dashboard.webp" alt="" width="1366" height="768" loading="lazy"></button>
           <figcaption>Dashboard: work orders by status, with the most recent ones ready to open.</figcaption>
         </figure>
-        <details class="more"><summary><span class="o">Read the full case study</span><span class="c">Hide the full case study</span></summary><div class="more-body">
         <p>On a plantation, pay depends on what was done, in which block and at what rate. The system ties those together, so a worker's payslip traces back to approved work orders.</p>
         <ul class="shots" data-shots="caseE" aria-label="Screenshots: Intent Harvest"></ul>
         <div class="design-block">
@@ -420,6 +409,34 @@
             </ul>
           </div>
         </div>
+        <div class="log-wrap">
+      <div class="log" aria-labelledby="log-title">
+        <div class="log-head"><strong id="log-title">A real production release</strong><span class="status" id="log-status">Passed</span></div>
+        <div class="log-job">
+          <h3><span>ci</span><span>2m 22s</span></h3>
+          <ol>
+            <li><span class="tick"><svg viewBox="0 0 10 10" fill="none" stroke-width="1.8"><path d="M2 5.2l2 2 4-4.4"/></svg></span><span>Initialize containers</span><span class="t">20s</span></li>
+            <li><span class="tick"><svg viewBox="0 0 10 10" fill="none" stroke-width="1.8"><path d="M2 5.2l2 2 4-4.4"/></svg></span><span>Set up Ruby</span><span class="t">1m 28s</span></li>
+            <li><span class="tick"><svg viewBox="0 0 10 10" fill="none" stroke-width="1.8"><path d="M2 5.2l2 2 4-4.4"/></svg></span><span>Prepare test database</span><span class="t">4s</span></li>
+            <li><span class="tick"><svg viewBox="0 0 10 10" fill="none" stroke-width="1.8"><path d="M2 5.2l2 2 4-4.4"/></svg></span><span>RuboCop</span><span class="t">5s</span></li>
+            <li><span class="tick"><svg viewBox="0 0 10 10" fill="none" stroke-width="1.8"><path d="M2 5.2l2 2 4-4.4"/></svg></span><span>Brakeman</span><span class="t">4s</span></li>
+            <li><span class="tick"><svg viewBox="0 0 10 10" fill="none" stroke-width="1.8"><path d="M2 5.2l2 2 4-4.4"/></svg></span><span>Bundler Audit</span><span class="t">2s</span></li>
+            <li><span class="tick"><svg viewBox="0 0 10 10" fill="none" stroke-width="1.8"><path d="M2 5.2l2 2 4-4.4"/></svg></span><span>Tests</span><span class="t">9s</span></li>
+          </ol>
+        </div>
+        <div class="log-job">
+          <h3><span>deploy</span><span>51s</span></h3>
+          <ol>
+            <li><span class="tick"><svg viewBox="0 0 10 10" fill="none" stroke-width="1.8"><path d="M2 5.2l2 2 4-4.4"/></svg></span><span>Notify Slack: starting</span><span class="t">0s</span></li>
+            <li><span class="tick"><svg viewBox="0 0 10 10" fill="none" stroke-width="1.8"><path d="M2 5.2l2 2 4-4.4"/></svg></span><span>Deploy to production</span><span class="t">38s</span></li>
+                        <li><span class="tick"><svg viewBox="0 0 10 10" fill="none" stroke-width="1.8"><path d="M2 5.2l2 2 4-4.4"/></svg></span><span>Create Sentry release</span><span class="t">2s</span></li>
+            <li><span class="tick"><svg viewBox="0 0 10 10" fill="none" stroke-width="1.8"><path d="M2 5.2l2 2 4-4.4"/></svg></span><span>Notify Slack: result</span><span class="t">0s</span></li>
+          </ol>
+        </div>
+        <div class="log-foot"><b>About 3 minutes from merge to production.</b> The same release used to take around 30 minutes by hand. If the health check fails, the previous version is restored automatically.</div>
+      </div>
+      <p class="log-cap">Step timings from a real pipeline run I built, with project details removed.</p>
+        </div>
         <p class="stackline">Anyone on the team can now release without waiting for the Technical Lead. 200+ engineering and project documents live centrally and inside each repository, next to the code they describe, and double as the mentoring handbook.</p>
         </div></details>
       </article>
@@ -445,31 +462,29 @@
   </div>
 </section>
 
-<!-- ENGINEERING SYSTEM -->
-<section class="sec night" id="engineering" aria-labelledby="eng-title">
+<!-- HOW I WORK -->
+<section class="sec" id="how" aria-labelledby="how-title">
   <div class="wrap">
     <div class="head-wide">
-      <p class="eyebrow">Engineering workflow</p>
-      <h2 id="eng-title">Engineering should be a system, not a collection of heroes.</h2>
-      <p class="lede">Every step protects a different part of delivery. Choose a step to see what happens there.</p>
+      <h2 id="how-title">How I lead delivery</h2>
+      <p class="lede">Three habits behind the results above. Open any of them for the full method.</p>
     </div>
+    <div class="ways">
+      <article class="way" id="engineering" aria-labelledby="engineering-title">
+        <h3 id="engineering-title">Engineering is a system, not a collection of heroes</h3>
+        <p>Ten steps from requirement to monitoring. Every feature gets a written Technical Analysis before any code.</p>
+        <details class="more"><summary><span class="o">See the 10-step workflow</span><span class="c">Hide the details</span></summary><div class="more-body">
     <div class="wf">
       <ol class="wf-rail" role="tablist" aria-label="Engineering workflow steps" id="wf-rail"></ol>
       <div class="wf-panel" role="tabpanel" id="wf-panel" tabindex="0"></div>
     </div>
     <p class="foot">Part of this comes from Michael Gerber's <cite>The E-Myth</cite>: consistent quality comes from systems people can follow, not from exceptional individuals. The same is true of engineering teams.</p>
-  </div>
-</section>
-
-<!-- LEADERSHIP: CAPACITY -->
-<section class="sec" id="leadership" aria-labelledby="lead-title">
-  <div class="wrap">
-    <div class="head-wide">
-      <p class="eyebrow">Leadership: capacity planning</p>
-      <h2 id="lead-title">A new task should change the plan, not silently increase someone's workload.</h2>
-      <p class="lede">Every request is logged, estimated and planned, so the cost of new scope is visible before anyone commits to it.</p>
-    </div>
-
+        </div></details>
+      </article>
+      <article class="way" id="leadership" aria-labelledby="leadership-title">
+        <h3 id="leadership-title">A new task changes the plan, not someone's workload</h3>
+        <p>Every request is logged, estimated and planned, so clients see the cost of new scope before anyone commits to it.</p>
+        <details class="more"><summary><span class="o">See how I plan capacity</span><span class="c">Hide the details</span></summary><div class="more-body">
     <div class="practice">
       <div>
         <h3>In practice: the work nobody planned for</h3>
@@ -561,18 +576,12 @@
         <p class="statement">I don't solve extra workload by asking people to work overtime. I change the plan, and I make the trade-off visible to the people who own the priorities.</p>
       </div>
     </div>
-  </div>
-</section>
-
-<!-- MENTORING -->
-<section class="sec" id="mentoring" aria-labelledby="mentor-title">
-  <div class="wrap sec-grid">
-    <div class="sec-head">
-      <p class="eyebrow">Leadership: mentoring</p>
-      <h2 id="mentor-title">Don't just give the solution. Transfer the knowledge.</h2>
-      <p class="lede">My responsibility as a Technical Lead is not only to solve problems, but to transfer the knowledge behind the solution.</p>
-    </div>
-    <div>
+        </div></details>
+      </article>
+      <article class="way" id="mentoring" aria-labelledby="mentoring-title">
+        <h3 id="mentoring-title">Don't just give the solution, transfer the knowledge</h3>
+        <p>4 of the 5 developers I mentored went on to own projects themselves.</p>
+        <details class="more"><summary><span class="o">See how I mentor</span><span class="c">Hide the details</span></summary><div class="more-body">
       <ol class="loop" aria-label="How a question becomes independence">
         <li>Today's question<small>A developer is stuck</small></li>
         <li>The solution, with reasoning<small>Not just the fix</small></li>
@@ -612,17 +621,18 @@
         <li>An apprentice with no framework or version-control experience was contributing production work within his first two months.</li>
       </ul>
       <blockquote class="quote"><p>I used to think responsibility meant doing as much as possible myself. Leadership turned out to mean building people who can take responsibility without depending on me.</p></blockquote>
+        </div></details>
+      </article>
     </div>
   </div>
 </section>
-
 
 <!-- PROJECTS -->
 <section class="sec" id="projects" aria-labelledby="projects-title">
   <div class="wrap">
     <div class="head-wide">
       <h2 id="projects-title">More projects</h2>
-      <p class="lede">Other work beyond the case studies. Personal and commercially sensitive details in screenshots are redacted.</p>
+      <p class="lede">Open a project for the problem, my part and screenshots. Personal and commercially sensitive details are redacted.</p>
     </div>
     <div id="project-list"></div>
   </div>

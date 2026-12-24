@@ -206,14 +206,46 @@
     });
   }
 
-  /* Projects */
+  /* Featured work */
+  function renderFeatured() {
+    $("#feats").innerHTML = SITE.featured
+      .map((p) => {
+        const im = IMG[p.img];
+        const site = p.url
+          ? `<a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.urlLabel || "Visit site")}</a>`
+          : "";
+        return `<li class="feat"><a class="feat-img" href="${esc(p.link)}" tabindex="-1" aria-hidden="true"><img src="${im.src}" alt="" width="${im.w}" height="${im.h}" loading="lazy"></a><div class="feat-role">${esc(p.role)}</div><h3>${esc(p.title)}</h3><p>${esc(p.text)}</p><p class="feat-result">${esc(p.result)}</p><p class="stack">${esc(p.stack)}</p><div class="feat-links"><a href="${esc(p.link)}">${esc(p.linkLabel)}</a>${site}</div></li>`;
+      })
+      .join("");
+  }
+
+  /* Projects: one row each, details on demand */
   function renderProjects() {
     $("#project-list").innerHTML = SITE.projects
       .map((p) => {
         const f = (k, v) => (v ? `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>` : "");
-        return `<article class="proj"><div><h3>${esc(p.title)}</h3><div class="meta">${esc(p.meta)}</div>${p.url ? `<a class="proj-link" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.urlLabel || "Visit site")}</a>` : ""}</div><dl>${f("Problem", p.problem)}${f("Engineering challenge", p.challenge)}</dl><dl>${f("What I did", p.did)}${f("Outcome", p.outcome)}${p.stack ? `<div><dt>Stack</dt><dd class="stack">${esc(p.stack)}</dd></div>` : ""}</dl>${p.shots ? `<ul class="shots" aria-label="Screenshots: ${esc(p.title)}">${shotsHTML(p.shots)}</ul>` : ""}</article>`;
+        const im = p.shots && IMG[p.shots[0].img];
+        const thumb = im
+          ? `<img src="${im.src}" alt="" width="${im.w}" height="${im.h}" loading="lazy">`
+          : `<span>${esc(p.title.split(" ").slice(0, 2).map((x) => x[0]).join("").toUpperCase())}</span>`;
+        return `<details class="proj-row"${p.id ? ` id="${esc(p.id)}"` : ""}><summary><span class="thumb">${thumb}</span><span class="proj-sum"><h3>${esc(p.title)}</h3><span>${esc(p.short || "")}</span></span></summary><article class="proj"><div><div class="meta">${esc(p.meta)}</div>${p.url ? `<a class="proj-link" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.urlLabel || "Visit site")}</a>` : ""}</div><dl>${f("Problem", p.problem)}${f("Engineering challenge", p.challenge)}</dl><dl>${f("What I did", p.did)}${f("Outcome", p.outcome)}${p.stack ? `<div><dt>Stack</dt><dd class="stack">${esc(p.stack)}</dd></div>` : ""}</dl>${p.shots ? `<ul class="shots" aria-label="Screenshots: ${esc(p.title)}">${shotsHTML(p.shots)}</ul>` : ""}</article></details>`;
       })
       .join("");
+  }
+
+  /* A link to a folded block opens it */
+  function initFoldedTargets() {
+    const open = (hash) => {
+      const t = hash.length > 1 && document.getElementById(hash.slice(1));
+      if (!t) return;
+      const d = t.tagName === "DETAILS" ? t : t.closest(".case, .way")?.querySelector("details.more");
+      if (d) d.open = true;
+    };
+    document.addEventListener("click", (e) => {
+      const a = e.target.closest('a[href^="#"]');
+      if (a) open(a.getAttribute("href"));
+    });
+    open(location.hash);
   }
 
   /* Toolbox */
@@ -241,12 +273,23 @@
     }
   }
 
-  /* Experience & education */
+  /* Experience & education: long lists show three bullets, the rest fold */
+  const bulletsHTML = (list) => {
+    const ul = (b) => `<ul>${b.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>`;
+    const cut = list.length > 4 ? 3 : list.length;
+    const rest = list.slice(cut);
+    return (
+      ul(list.slice(0, cut)) +
+      (rest.length
+        ? `<details class="job-more"><summary><span class="o">Show ${rest.length} more</span><span class="c">Show less</span></summary>${ul(rest)}</details>`
+        : "")
+    );
+  };
   function renderExperience() {
     $("#jobs").innerHTML = SITE.experience
       .map(
         (j) =>
-          `<li class="job${j.compact ? " compact" : ""}"><div class="when">${esc(j.when)}</div><div><h3>${esc(j.company)}</h3><div class="role">${esc(j.role)}${j.loc ? `<br><span class="loc">${esc(j.loc)}</span>` : ""}</div>${j.bullets ? `<ul>${j.bullets.map((b) => `<li>${esc(b)}</li>`).join("")}</ul>` : ""}${j.stack ? `<div class="stack">${esc(j.stack)}</div>` : ""}${j.shots ? `<ul class="shots small" aria-label="Screenshots: ${esc(j.company)}">${shotsHTML(j.shots)}</ul>` : ""}</div></li>`,
+          `<li class="job${j.compact ? " compact" : ""}"><div class="when">${esc(j.when)}</div><div><h3>${esc(j.company)}</h3><div class="role">${esc(j.role)}${j.loc ? `<br><span class="loc">${esc(j.loc)}</span>` : ""}</div>${j.bullets ? bulletsHTML(j.bullets) : ""}${j.stack ? `<div class="stack">${esc(j.stack)}</div>` : ""}${j.shots ? `<ul class="shots small" aria-label="Screenshots: ${esc(j.company)}">${shotsHTML(j.shots)}</ul>` : ""}</div></li>`,
       )
       .join("");
     if (SITE.education.length) {
@@ -286,29 +329,6 @@
     lb.addEventListener("click", (e) => {
       if (e.target === lb) lb.close();
     });
-  }
-
-  /* Release log: one orchestrated moment on load */
-  function playReleaseLog() {
-    if (!reduced) {
-      const lines = [...document.querySelectorAll(".log-job li")],
-        status = $("#log-status");
-      lines.forEach((l) => l.classList.add("pending"));
-      status.textContent = "Running";
-      status.classList.add("running");
-      lines.forEach((l, i) =>
-        setTimeout(
-          () => {
-            l.classList.remove("pending");
-            if (i === lines.length - 1) {
-              status.textContent = "Passed";
-              status.classList.remove("running");
-            }
-          },
-          350 + i * 130,
-        ),
-      );
-    }
   }
 
   /* Nav: mobile menu, scrolled border, current section */
@@ -361,10 +381,10 @@
       );
       [
         "impact",
+        "work",
         "experience",
         "cases",
-        "engineering",
-        "leadership",
+        "how",
         "projects",
         "writing",
         "contact",
@@ -382,11 +402,12 @@
   initWorkflow();
   initCapacityPlanner();
   renderCaseShots();
+  renderFeatured();
   renderProjects();
   renderToolbox();
   renderWriting();
   renderExperience();
   initLightbox();
-  playReleaseLog();
+  initFoldedTargets();
   initNav();
 })();

@@ -50,6 +50,42 @@ const SITE = {
     },
   ],
 
+  // Three highlighted systems, right after the metrics. link is an anchor on this page.
+  featured: [
+    {
+      img: "fins_admin_approval",
+      title: "BruFINS",
+      role: "Backend lead",
+      text: "National fisheries system for the Department of Fisheries, Brunei. Officers approve on desktop, fishing companies file trips from a mobile app that works offline.",
+      result: "In production on target, September 2026",
+      stack: "Rails 8 API, PostgreSQL, Vue 3 PWA",
+      link: "#case-d",
+      linkLabel: "Read the case study",
+    },
+    {
+      img: "ih_approvals",
+      title: "Intent Harvest",
+      role: "Main developer",
+      text: "Runs a palm oil plantation from field work order to payslip: approvals, workers, inventory, production and payroll.",
+      result: "6,180 work orders completed in production",
+      stack: "Rails 8, PostgreSQL, Hotwire",
+      link: "#case-e",
+      linkLabel: "Read the case study",
+    },
+    {
+      img: "ca_checkin",
+      title: "CariAcara",
+      role: "Founder, solo build",
+      text: "Event discovery and ticketing for Indonesia: online payment, e-tickets, QR check-in and an organizer dashboard.",
+      result: "Live since April 2026",
+      stack: "Rails 8, PostgreSQL, Hotwire, Faspay",
+      link: "#proj-cariacara",
+      linkLabel: "See the project",
+      url: "https://cariacara.id/",
+      urlLabel: "Visit cariacara.id",
+    },
+  ],
+
   workflow: [
     {
       title: "Requirement",
@@ -178,7 +214,9 @@ const SITE = {
   // Optional per project: url + urlLabel adds a link under the title.
   projects: [
     {
+      id: "proj-cariacara",
       title: "CariAcara",
+      short: "Event discovery and ticketing platform. Founder.",
       meta: "Event discovery and ticketing platform. Founder and Director. Started July 2025, live since April 2026.",
       url: "https://cariacara.id/",
       urlLabel: "Visit cariacara.id",
@@ -202,6 +240,7 @@ const SITE = {
     },
     {
       title: "ST Insight Hub, client BI portal",
+      short: "One secure portal for client BI dashboards. Solo build.",
       meta: "Advisory analytics. Owner, solo build. January – April 2026.",
       problem:
         "Clients needed access to business intelligence dashboards without exposing internal infrastructure.",
@@ -226,6 +265,7 @@ const SITE = {
     },
     {
       title: "Semporna Jetty Resorts",
+      short: "Guest manifests and waste reporting for resorts in Sabah.",
       meta: "Resort registration and guest manifests, Semporna, Sabah. ST Advisory, team project. August 2026 – present.",
       problem:
         "Resorts around Semporna need one place to file guest and boat manifests and report their waste, and the authorities need to see it across every resort.",
@@ -248,6 +288,7 @@ const SITE = {
     },
     {
       title: "AIMS",
+      short: "Brunei's agriculture information system. Contributor.",
       meta: "Agriculture Information Management System, Department of Agriculture and Agrifood, Brunei. ST Advisory, contributor. April 2026 – present.",
       problem:
         "The department manages crops, livestock, agrifood and biosecurity data in one large system that many developers work on.",
@@ -270,6 +311,7 @@ const SITE = {
     },
     {
       title: "LKM-SEP",
+      short: "Cocoa price and census data for the Malaysian Cocoa Board.",
       meta: "Economic data system for the Malaysian Cocoa Board. ST Advisory, team project. March – August 2026.",
       problem:
         "The board tracks cocoa prices, trade data, and estate and smallholder censuses, and its daily price records have to reach another database on schedule.",
@@ -288,6 +330,7 @@ const SITE = {
     },
     {
       title: "Rural Tourism API",
+      short: "Booking backend for rural tourism operators in Sabah.",
       meta: "Booking backend for rural tourism operators in Sabah. ST Advisory, main backend contributor. December 2025 – August 2026.",
       problem:
         "Rural tourism operators and associations need to manage activities, accommodation and bookings in one system.",
@@ -296,6 +339,7 @@ const SITE = {
     },
     {
       title: "National digital identity integration",
+      short: "National digital ID login for a public sector platform. Technical lead.",
       meta: "Public sector. Technical lead, with a developer I mentored as owner. June 2026.",
       problem:
         "An existing platform had to integrate with a national digital identity service as a prerequisite for continued use.",
@@ -304,6 +348,7 @@ const SITE = {
     },
     {
       title: "Multi-tenant SaaS for field service and events",
+      short: "Job tracking, events and memberships in one tenant dashboard.",
       meta: "Virtual Spirit (NinjaSuite). Ruby on Rails developer. 2024–2025.",
       problem: "Businesses needed to run maintenance jobs, events and memberships from one tenant dashboard.",
       did: "Built and maintained a maintenance job manager with job-progress tracking, staff assignment and a mobile view for field staff to clock in and resolve jobs, plus an event and membership platform with a tenant dashboard and a PWA for attendees.",
@@ -326,6 +371,7 @@ const SITE = {
     },
     {
       title: "Event Unair",
+      short: "Campus event management and ticketing platform.",
       meta: "Universitas Airlangga. Full stack engineer. 2018–2019.",
       problem:
         "Events held across the university needed one platform for registration, ticket sales, participant management and reporting.",
@@ -499,9 +545,9 @@ const SITE = {
       loc: "Kuala Lumpur, working remotely from Surabaya with teams in Malaysia and Brunei",
       bullets: [
         "Led end-to-end delivery (requirement, design, development, monitoring) across 13+ projects and initiatives for government and private-sector clients; all 11 completed projects delivered within their agreed timelines.",
-        "Run task planning, estimation and resource allocation, with timeline tracking and daily syncs to catch bottlenecks and redistribute workload early.",
         "Replaced manual releases with GitHub Actions CI/CD, quality gates, health checks and automatic rollback: release time from ~30 to ~3 minutes, recovery under 5 minutes.",
         "Hands-on backend lead on BruFINS, the national fisheries system of the Department of Fisheries, Brunei Darussalam, while mentoring 5 developers across three countries; 4 reached project ownership.",
+        "Run task planning, estimation and resource allocation, with timeline tracking and daily syncs to catch bottlenecks and redistribute workload early.",
         "Introduced Technical Analysis before coding, five-stage code review and 200+ shared engineering documents, and cut developer environment setup from days to about 5 minutes.",
         "Wrote the formal performance reviews that management used for bonus and employment decisions.",
       ],
@@ -559,13 +605,13 @@ const SITE = {
 
   // What I'm looking for (Contact section). Rows with an empty value stay hidden.
   lookingFor: [
-    { label: "Open to", value: "Technical Lead, Senior Software Engineer, Engineering or IT Manager" },
+    { label: "Open to", value: "Senior Rails Engineer, Technical Lead. Also open to Engineering Manager" },
     {
       label: "Work setup",
       value: "Remote from Surabaya (UTC+7), experienced leading a team across Malaysia, Brunei and Indonesia",
     },
     { label: "Engagement", value: "" }, // e.g. "Full-time or long-term contract"
-    { label: "Languages", value: "Indonesian (native), English (conversational)" },
+    { label: "Languages", value: "Indonesian (native), English (working proficiency, used daily with teams in Malaysia and Brunei)" },
   ],
 
   // Education. The section stays hidden if this list is empty.
