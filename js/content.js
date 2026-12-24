@@ -188,10 +188,17 @@ const SITE = {
       outcome:
         "Live since April 2026, with automated deployment, a staging environment, rollback and error monitoring.",
       stack: "Ruby on Rails 8, PostgreSQL, Hotwire, Solid Queue, Docker, Cloudflare, GitHub Actions, Sentry",
+      shots: [
+        { img: "ca_home", caption: "Home page: event search with type, price and date filters." },
+        { img: "ca_event", caption: "Event page: schedule, venue, countdown and sharing." },
+        { img: "ca_calendar", caption: "Calendar view: events per day across the month." },
+        { img: "ca_map", caption: "Map view: events by location." },
+        { img: "ca_mobile", caption: "Mobile view with bottom navigation." },
+      ],
     },
     {
       title: "ST Insight Hub, client BI portal",
-      meta: "Advisory analytics. Owner, solo build. March 2026, three weeks.",
+      meta: "Advisory analytics. Owner, solo build. January – April 2026.",
       problem:
         "Clients needed access to business intelligence dashboards without exposing internal infrastructure.",
       did: "Designed, built and shipped the portal end to end.",
@@ -608,6 +615,11 @@ const IMG = {
   aims_production: { w: 1366, h: 768, src: "images/aims-production.webp" },
   lkm_dashboard: { w: 1366, h: 860, src: "images/lkm-dashboard.webp" },
   lkm_centres: { w: 1366, h: 860, src: "images/lkm-centres.webp" },
+  ca_home: { w: 1366, h: 768, src: "images/ca-home.webp" },
+  ca_event: { w: 1366, h: 600, src: "images/ca-event.webp" },
+  ca_calendar: { w: 1366, h: 768, src: "images/ca-calendar.webp" },
+  ca_map: { w: 1366, h: 768, src: "images/ca-map.webp" },
+  ca_mobile: { w: 560, h: 1212, src: "images/ca-mobile.webp" },
   unair_events: { w: 572, h: 394, src: "images/unair-events.webp" },
   unair_search: { w: 487, h: 360, src: "images/unair-search.webp" },
 };
