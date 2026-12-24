@@ -1,6 +1,6 @@
-# arya020595.github.io
+# arya_portfolio
 
-Personal portfolio: plain HTML, CSS and JavaScript, no build step. GitHub Pages serves this repository as is.
+Personal portfolio: plain HTML, CSS and JavaScript, no build step. GitHub Pages serves this repository as is. Live at https://arya020595.github.io/arya_portfolio/.
 
 | Path | What it holds |
 |---|---|
