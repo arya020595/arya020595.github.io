@@ -560,6 +560,11 @@ const SITE = {
   // Education. The section stays hidden if this list is empty.
   education: [
     {
+      degree: "Bachelor's degree (S1) in Information and Library Science",
+      school: "Universitas Airlangga, Surabaya",
+      years: "2014 – 2018",
+    },
+    {
       degree: "Diploma (D1) in Information Systems",
       school: "Institut Teknologi Sepuluh Nopember (ITS), Surabaya",
       years: "Aug 2013 – Aug 2014",
