@@ -211,7 +211,7 @@
     $("#project-list").innerHTML = SITE.projects
       .map((p) => {
         const f = (k, v) => (v ? `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>` : "");
-        return `<article class="proj"><div><h3>${esc(p.title)}</h3><div class="meta">${esc(p.meta)}</div></div><dl>${f("Problem", p.problem)}${f("Engineering challenge", p.challenge)}</dl><dl>${f("What I did", p.did)}${f("Outcome", p.outcome)}${p.stack ? `<div><dt>Stack</dt><dd class="stack">${esc(p.stack)}</dd></div>` : ""}</dl>${p.shots ? `<ul class="shots" aria-label="Screenshots: ${esc(p.title)}">${shotsHTML(p.shots)}</ul>` : ""}</article>`;
+        return `<article class="proj"><div><h3>${esc(p.title)}</h3><div class="meta">${esc(p.meta)}</div>${p.url ? `<a class="proj-link" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.urlLabel || "Visit site")}</a>` : ""}</div><dl>${f("Problem", p.problem)}${f("Engineering challenge", p.challenge)}</dl><dl>${f("What I did", p.did)}${f("Outcome", p.outcome)}${p.stack ? `<div><dt>Stack</dt><dd class="stack">${esc(p.stack)}</dd></div>` : ""}</dl>${p.shots ? `<ul class="shots" aria-label="Screenshots: ${esc(p.title)}">${shotsHTML(p.shots)}</ul>` : ""}</article>`;
       })
       .join("");
   }

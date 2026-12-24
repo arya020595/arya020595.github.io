@@ -175,7 +175,20 @@ const SITE = {
     ],
   },
 
+  // Optional per project: url + urlLabel adds a link under the title.
   projects: [
+    {
+      title: "CariAcara",
+      meta: "Event discovery and ticketing platform. Founder and CEO. December 2025 – present.",
+      url: "https://cariacara.id/",
+      urlLabel: "Visit cariacara.id",
+      problem:
+        "People in Indonesia need one place to find events, and small organizers need a simple way to sell tickets and manage attendees.",
+      did: "Designed, built and launched the platform: event discovery with map and calendar views, online ticket sales, e-tickets, QR check-in and an organizer dashboard. Integrated the Faspay payment gateway and resolved a firewall conflict that was blocking its webhooks.",
+      outcome:
+        "Live in production, with automated deployment, a staging environment, rollback and error monitoring.",
+      stack: "Ruby on Rails 8, PostgreSQL, Hotwire, Solid Queue, Docker, Cloudflare, GitHub Actions, Sentry",
+    },
     {
       title: "Client BI portal",
       meta: "Advisory analytics. Owner, solo build. March 2026, three weeks.",
@@ -287,6 +300,7 @@ const SITE = {
         "Nginx",
         "Linux",
         "SSL/TLS",
+        "Cloudflare",
         "Portainer",
         "Google Cloud Platform",
       ],
@@ -344,9 +358,23 @@ const SITE = {
         "Run task planning, estimation and resource allocation, with timeline tracking and daily syncs to catch bottlenecks and redistribute workload early.",
         "Replaced manual releases with GitHub Actions CI/CD, quality gates, health checks and automatic rollback: release time from ~30 to ~3 minutes, recovery under 5 minutes.",
         "Hands-on backend lead on BruFINS, the national fisheries system of the Department of Fisheries, Brunei Darussalam, while mentoring 5 developers across three countries; 4 reached project ownership.",
+        "Introduced Technical Analysis before coding, five-stage code review and 200+ shared engineering documents, and cut developer environment setup from days to about 5 minutes.",
+        "Wrote the formal performance reviews that management used for bonus and employment decisions.",
       ],
       stack:
         "Ruby on Rails 8, PostgreSQL, Stimulus, Vue.js, Quasar, Bootstrap, IndexedDB, Docker, GitHub Actions, Sentry",
+    },
+    {
+      company: "CariAcara",
+      role: "Founder and CEO",
+      when: "Dec 2025 – Present",
+      loc: "Surabaya",
+      bullets: [
+        "Designed, built and launched an event discovery and ticketing platform with map and calendar views, online ticket sales, e-tickets, QR check-in and an organizer dashboard.",
+        "Integrated the Faspay payment gateway and resolved a firewall conflict that was blocking its webhooks.",
+        "Run the full stack in production, including CI/CD with staging and rollback.",
+      ],
+      stack: "Ruby on Rails 8, PostgreSQL, Hotwire, Solid Queue, Docker, Cloudflare, Sentry",
     },
     {
       company: "Virtual Spirit",
