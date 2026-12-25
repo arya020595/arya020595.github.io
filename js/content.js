@@ -77,7 +77,7 @@ const SITE = {
       title: "CariAcara",
       role: "Founder, solo build",
       text: "Event discovery and ticketing for Indonesia: online payment, e-tickets, QR check-in and an organizer dashboard.",
-      result: "Live since April 2026",
+      result: "Live since April 2026, 3,500+ automated tests",
       stack: "Rails 8, PostgreSQL, Hotwire, Faspay",
       link: "#proj-cariacara",
       linkLabel: "See the project",
@@ -211,7 +211,7 @@ const SITE = {
     ],
   },
 
-  // Optional per project: url + urlLabel adds a link under the title.
+  // Optional per project: url + urlLabel adds a link under the title, and guideUrl + guideLabel adds a second one.
   projects: [
     {
       id: "proj-cariacara",
@@ -220,11 +220,13 @@ const SITE = {
       meta: "Event discovery and ticketing platform. Founder and Director. Started July 2025, live since April 2026.",
       url: "https://cariacara.id/",
       urlLabel: "Visit cariacara.id",
+      guideUrl: "https://cariacara.id/organizer-guide",
+      guideLabel: "Open the organizer guide (Indonesian)",
       problem:
         "People in Indonesia need one place to find events, and small organizers need a simple way to sell tickets and manage attendees.",
       did: "Designed, built and launched the platform: event discovery with map and calendar views, online ticket sales, e-tickets, QR check-in and an organizer dashboard. Integrated the Faspay payment gateway and resolved a firewall conflict that was blocking its webhooks.",
       outcome:
-        "Live since April 2026, with automated deployment, a staging environment, rollback and error monitoring.",
+        "Live since April 2026, with 3,500+ automated tests, a staging environment, one-step rollback and error monitoring. The build pipeline scans each container image for known vulnerabilities and signs it before deployment.",
       stack: "Ruby on Rails 8, PostgreSQL, Hotwire, Solid Queue, Docker, Cloudflare, GitHub Actions, Sentry",
       shots: [
         { img: "ca_home", caption: "Home page: event search with type, price and date filters." },
@@ -631,7 +633,7 @@ const SITE = {
       bullets: [
         "Planned, designed and built an event discovery and ticketing platform, live since April 2026, with map and calendar views, online ticket sales, e-tickets, QR check-in and an organizer dashboard.",
         "Integrated the Faspay payment gateway and resolved a firewall conflict that was blocking its webhooks.",
-        "Run the full stack in production, including CI/CD with staging and rollback.",
+        "Run the full stack in production, with 3,500+ automated tests, security scans, signed container images, staging and rollback.",
       ],
       stack: "Ruby on Rails 8, PostgreSQL, Hotwire, Solid Queue, Docker, Cloudflare, Sentry",
     },
@@ -743,8 +745,8 @@ const IMG = {
   rutec_users: { w: 1280, h: 800, src: "images/rutec-users.webp" },
   ca_home: { w: 1366, h: 768, src: "images/ca-home.webp" },
   ca_event: { w: 1366, h: 600, src: "images/ca-event.webp" },
-  ca_ticket: { w: 560, h: 1212, src: "images/ca-ticket.webp" },
-  ca_checkin: { w: 1366, h: 768, src: "images/ca-checkin.webp" },
+  ca_ticket: { w: 720, h: 1440, src: "images/ca-ticket.webp" },
+  ca_checkin: { w: 1590, h: 894, src: "images/ca-checkin.webp" },
   ca_orders: { w: 1366, h: 768, src: "images/ca-orders.webp" },
   ca_earnings: { w: 1366, h: 768, src: "images/ca-earnings.webp" },
   ca_calendar: { w: 1366, h: 768, src: "images/ca-calendar.webp" },
