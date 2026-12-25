@@ -50,42 +50,6 @@ const SITE = {
     },
   ],
 
-  // Three highlighted systems, right after the metrics. link is an anchor on this page.
-  featured: [
-    {
-      img: "fins_admin_approval",
-      title: "BruFINS",
-      role: "Backend lead",
-      text: "National fisheries system for the Department of Fisheries, Brunei. Officers approve on desktop, fishing companies file trips from a mobile app that works offline.",
-      result: "In production on target, September 2026",
-      stack: "Rails 8 API, PostgreSQL, Vue 3 PWA",
-      link: "#case-d",
-      linkLabel: "Read the case study",
-    },
-    {
-      img: "ih_approvals",
-      title: "Intent Harvest",
-      role: "Main developer",
-      text: "Runs a palm oil plantation from field work order to payslip: approvals, workers, inventory, production and payroll.",
-      result: "6,180 work orders completed in production",
-      stack: "Rails 8, PostgreSQL, Hotwire",
-      link: "#case-e",
-      linkLabel: "Read the case study",
-    },
-    {
-      img: "ca_checkin",
-      title: "CariAcara",
-      role: "Founder, solo build",
-      text: "Event discovery and ticketing for Indonesia: online payment, e-tickets, QR check-in and an organizer dashboard.",
-      result: "Live since April 2026, 3,500+ automated tests",
-      stack: "Rails 8, PostgreSQL, Hotwire, Faspay",
-      link: "#proj-cariacara",
-      linkLabel: "See the project",
-      url: "https://cariacara.id/",
-      urlLabel: "Visit cariacara.id",
-    },
-  ],
-
   workflow: [
     {
       title: "Requirement",

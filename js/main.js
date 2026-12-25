@@ -206,31 +206,22 @@
     });
   }
 
-  /* Featured work */
-  function renderFeatured() {
-    $("#feats").innerHTML = SITE.featured
-      .map((p) => {
-        const im = IMG[p.img];
-        const site = p.url
-          ? `<a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.urlLabel || "Visit site")}</a>`
-          : "";
-        return `<li class="feat"><a class="feat-img" href="${esc(p.link)}" tabindex="-1" aria-hidden="true"><img src="${im.src}" alt="" width="${im.w}" height="${im.h}" loading="lazy"></a><div class="feat-role">${esc(p.role)}</div><h3>${esc(p.title)}</h3><p>${esc(p.text)}</p><p class="feat-result">${esc(p.result)}</p><p class="stack">${esc(p.stack)}</p><div class="feat-links"><a href="${esc(p.link)}">${esc(p.linkLabel)}</a>${site}</div></li>`;
-      })
-      .join("");
-  }
-
-  /* Projects: one row each, details on demand */
+  /* Projects: one row each, details on demand. The first five show, the rest fold. */
   function renderProjects() {
-    $("#project-list").innerHTML = SITE.projects
-      .map((p) => {
-        const f = (k, v) => (v ? `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>` : "");
-        const im = p.shots && IMG[p.shots[0].img];
-        const thumb = im
-          ? `<img src="${im.src}" alt="" width="${im.w}" height="${im.h}" loading="lazy">`
-          : `<span>${esc(p.title.split(" ").slice(0, 2).map((x) => x[0]).join("").toUpperCase())}</span>`;
-        return `<details class="proj-row"${p.id ? ` id="${esc(p.id)}"` : ""}><summary><span class="thumb">${thumb}</span><span class="proj-sum"><h3>${esc(p.title)}</h3><span>${esc(p.short || "")}</span></span></summary><article class="proj"><div><div class="meta">${esc(p.meta)}</div>${p.url ? `<a class="proj-link" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.urlLabel || "Visit site")}</a>` : ""}${p.guideUrl ? `<br><a class="proj-link" href="${esc(p.guideUrl)}" target="_blank" rel="noopener">${esc(p.guideLabel)}</a>` : ""}</div><dl>${f("Problem", p.problem)}${f("Engineering challenge", p.challenge)}</dl><dl>${f("What I did", p.did)}${f("Outcome", p.outcome)}${p.stack ? `<div><dt>Stack</dt><dd class="stack">${esc(p.stack)}</dd></div>` : ""}</dl>${p.shots ? `<ul class="shots" aria-label="Screenshots: ${esc(p.title)}">${shotsHTML(p.shots)}</ul>` : ""}</article></details>`;
-      })
-      .join("");
+    const rows = SITE.projects.map((p) => {
+      const f = (k, v) => (v ? `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>` : "");
+      const im = p.shots && IMG[p.shots[0].img];
+      const thumb = im
+        ? `<img src="${im.src}" alt="" width="${im.w}" height="${im.h}" loading="lazy">`
+        : `<span>${esc(p.title.split(" ").slice(0, 2).map((x) => x[0]).join("").toUpperCase())}</span>`;
+      return `<details class="proj-row"${p.id ? ` id="${esc(p.id)}"` : ""}><summary><span class="thumb">${thumb}</span><span class="proj-sum"><h3>${esc(p.title)}</h3><span>${esc(p.short || "")}</span></span></summary><article class="proj"><div><div class="meta">${esc(p.meta)}</div>${p.url ? `<a class="proj-link" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.urlLabel || "Visit site")}</a>` : ""}${p.guideUrl ? `<br><a class="proj-link" href="${esc(p.guideUrl)}" target="_blank" rel="noopener">${esc(p.guideLabel)}</a>` : ""}</div><dl>${f("Problem", p.problem)}${f("Engineering challenge", p.challenge)}</dl><dl>${f("What I did", p.did)}${f("Outcome", p.outcome)}${p.stack ? `<div><dt>Stack</dt><dd class="stack">${esc(p.stack)}</dd></div>` : ""}</dl>${p.shots ? `<ul class="shots" aria-label="Screenshots: ${esc(p.title)}">${shotsHTML(p.shots)}</ul>` : ""}</article></details>`;
+    });
+    const rest = rows.slice(5);
+    $("#project-list").innerHTML =
+      rows.slice(0, 5).join("") +
+      (rest.length
+        ? `<details class="job-more"><summary><span class="o">Show ${rest.length} more projects</span><span class="c">Show fewer projects</span></summary>${rest.join("")}</details>`
+        : "");
   }
 
   /* A link to a folded block opens it */
@@ -402,7 +393,6 @@
   initWorkflow();
   initCapacityPlanner();
   renderCaseShots();
-  renderFeatured();
   renderProjects();
   renderToolbox();
   renderWriting();

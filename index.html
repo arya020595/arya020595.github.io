@@ -65,9 +65,8 @@
     <nav aria-label="Primary">
       <ul class="nav-links" id="nav-links">
         <li><a href="#impact">Impact</a></li>
-        <li><a href="#work">Work</a></li>
-        <li><a href="#experience">Experience</a></li>
         <li><a href="#cases">Case Studies</a></li>
+        <li><a href="#experience">Experience</a></li>
         <li><a href="#how">How I Lead</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#writing">Writing</a></li>
@@ -101,7 +100,7 @@
       <h1 id="hero-title">Technical Lead who ships Ruby on Rails systems for government and business.</h1>
       <p class="intro">8 years building production software, from a national fisheries platform to an e-pharmacy handling 700+ orders a day. I design it, build it, and lead the team that delivers it.</p>
       <div class="cta-row">
-        <a class="btn btn-primary" href="#work">See my work</a>
+        <a class="btn btn-primary" href="#cases">See my work</a>
         <a class="btn btn-ghost" data-link="resume">View resume</a>
       </div>
       <dl class="quick">
@@ -133,31 +132,9 @@
   </div>
 </section>
 
-<!-- FEATURED WORK -->
-<section class="sec" id="work" aria-labelledby="work-title">
-  <div class="wrap">
-    <div class="head-wide">
-      <h2 id="work-title">Featured work</h2>
-    </div>
-    <ul class="feats" id="feats"></ul>
-  </div>
-</section>
-
-<!-- EXPERIENCE -->
-<section class="sec" id="experience" aria-labelledby="exp-title">
-  <div class="wrap">
-    <div class="head-wide">
-      <h2 id="exp-title">Career experience</h2>
-    </div>
-    <div>
-      <ol class="jobs" id="jobs"></ol>
-      <div class="edu" id="education" hidden></div>
-    </div>
-  </div>
-</section>
-
 <!-- CASE STUDIES -->
 <section class="sec" id="cases" aria-labelledby="cases-title">
+  <span id="work"></span>
   <div class="wrap sec-grid">
     <div class="sec-head">
       <h2 id="cases-title">Selected engineering impact</h2>
@@ -169,11 +146,11 @@
         <h3 id="case-a">Production scale and reliability</h3>
         <p class="summary">I joined the e-pharmacy in its early stage and stayed as it grew to 700+ orders a day. The 90% drop in failed orders didn't come from one optimization: it came from fixing three separate failure modes. From 2022 I led the team of 5 that ran it.</p>
         <ul class="figs three"><li><div class="v">3</div><div class="k">separate failure modes behind the 90% drop</div></li><li><div class="v">&lt; 30 min</div><div class="k">medication delivery through partner integrations</div></li><li><div class="v">60+</div><div class="k">production releases covered by my documentation</div></li></ul>
+        <details class="more"><summary><span class="o">Read the full case study</span><span class="c">Hide the full case study</span></summary><div class="more-body">
         <figure class="case-fig">
           <button type="button" class="shot" data-img="ep_shop_desktop" data-cap="Alodokter Shop storefront: medicines ordered online and fulfilled by partner pharmacies and couriers." aria-label="Enlarge screenshot: Alodokter Shop storefront"><img src="images/ep-shop-desktop.webp" alt="" width="1026" height="868" loading="lazy"></button>
           <figcaption>Alodokter Shop storefront. Every order here depends on a partner pharmacy and a courier.</figcaption>
         </figure>
-        <details class="more"><summary><span class="o">Read the full case study</span><span class="c">Hide the full case study</span></summary><div class="more-body">
         <p>Every order coordinated external systems: pharmacy partners for stock and fulfilment, courier partners for delivery. As volume grew, each weak point between them turned into failed orders: before this work, failed orders were an almost daily issue, mostly checkout timeouts and partner out-of-stock rejections.</p>
         <div class="design-block arch-block">
           <h4>Where the load moved</h4>
@@ -462,6 +439,19 @@
         </dl>
         </div></details>
       </article>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="sec" id="experience" aria-labelledby="exp-title">
+  <div class="wrap">
+    <div class="head-wide">
+      <h2 id="exp-title">Career experience</h2>
+    </div>
+    <div>
+      <ol class="jobs" id="jobs"></ol>
+      <div class="edu" id="education" hidden></div>
     </div>
   </div>
 </section>
